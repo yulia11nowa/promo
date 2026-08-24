@@ -1,0 +1,13 @@
+{
+  "name": "tilda-promocodes",
+  "version": "1.0.0",
+  "description": "Автоматическое создание промокодов в административной панели Tilda через Playwright",
+  "type": "commonjs",
+  "main": "create-promocodes.js",
+  "scripts": {
+    "start": "node create-promocodes.js"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0"
+  }
+}
